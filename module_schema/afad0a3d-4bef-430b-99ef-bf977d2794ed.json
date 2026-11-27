@@ -1,0 +1,29 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2026-11-27T11:20:33.4Z",
+  "updatedAt": "2026-11-27T11:20:33.4Z",
+  "isDeleted": false,
+  "entityId": "afad0a3d-4bef-430b-99ef-bf977d2794ed",
+  "name": "SA_Ratio",
+  "moduleId": "ba363459-fb74-4b9f-ac36-910611385970",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": null
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-27T11:20:33.403022Z",
+   "updatedAt": "2026-11-27T11:20:33.403022Z",
+   "entityCommitId": "",
+   "entityType": "module_schema",
+   "entityId": "afad0a3d-4bef-430b-99ef-bf977d2794ed",
+   "entityVersion": "live",
+   "entityNodeId": "module",
+   "dependencyType": "module",
+   "dependencyId": "ba363459-fb74-4b9f-ac36-910611385970",
+   "dependencyVersion": "live"
+  }
+ ]
+}

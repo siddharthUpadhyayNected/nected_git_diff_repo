@@ -1,0 +1,29 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2026-11-27T11:20:33.397Z",
+  "updatedAt": "2026-11-27T11:20:33.397Z",
+  "isDeleted": false,
+  "entityId": "a54b0c99-af45-4adf-93d1-012e90b99a15",
+  "name": "gender",
+  "moduleId": "ba363459-fb74-4b9f-ac36-910611385970",
+  "dataType": "string",
+  "usageType": "optional",
+  "options": null
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-27T11:20:33.399876Z",
+   "updatedAt": "2026-11-27T11:20:33.399876Z",
+   "entityCommitId": "",
+   "entityType": "module_schema",
+   "entityId": "a54b0c99-af45-4adf-93d1-012e90b99a15",
+   "entityVersion": "live",
+   "entityNodeId": "module",
+   "dependencyType": "module",
+   "dependencyId": "ba363459-fb74-4b9f-ac36-910611385970",
+   "dependencyVersion": "live"
+  }
+ ]
+}

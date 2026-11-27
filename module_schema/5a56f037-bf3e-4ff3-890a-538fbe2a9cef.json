@@ -1,0 +1,44 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2026-11-27T11:20:33.389Z",
+  "updatedAt": "2026-11-27T11:20:33.389Z",
+  "isDeleted": false,
+  "entityId": "5a56f037-bf3e-4ff3-890a-538fbe2a9cef",
+  "name": "riderDetails",
+  "moduleId": "ba363459-fb74-4b9f-ac36-910611385970",
+  "dataType": "list",
+  "usageType": "optional",
+  "options": [
+   {
+    "value": [
+     {
+      "riderBenefitTerm": 7,
+      "riderSumAssured": 0,
+      "ridercode": "ADD"
+     },
+     {
+      "riderBenefitTerm": 7,
+      "riderSumAssured": 0,
+      "ridercode": "ADB"
+     }
+    ]
+   }
+  ]
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-27T11:20:33.392423Z",
+   "updatedAt": "2026-11-27T11:20:33.392423Z",
+   "entityCommitId": "",
+   "entityType": "module_schema",
+   "entityId": "5a56f037-bf3e-4ff3-890a-538fbe2a9cef",
+   "entityVersion": "live",
+   "entityNodeId": "module",
+   "dependencyType": "module",
+   "dependencyId": "ba363459-fb74-4b9f-ac36-910611385970",
+   "dependencyVersion": "live"
+  }
+ ]
+}

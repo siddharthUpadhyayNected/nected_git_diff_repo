@@ -1,0 +1,29 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2026-11-27T11:20:33.393Z",
+  "updatedAt": "2026-11-27T11:20:33.393Z",
+  "isDeleted": false,
+  "entityId": "d5978648-3a6e-4054-b196-e984145676e1",
+  "name": "MSAR",
+  "moduleId": "ba363459-fb74-4b9f-ac36-910611385970",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": null
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-27T11:20:33.396672Z",
+   "updatedAt": "2026-11-27T11:20:33.396672Z",
+   "entityCommitId": "",
+   "entityType": "module_schema",
+   "entityId": "d5978648-3a6e-4054-b196-e984145676e1",
+   "entityVersion": "live",
+   "entityNodeId": "module",
+   "dependencyType": "module",
+   "dependencyId": "ba363459-fb74-4b9f-ac36-910611385970",
+   "dependencyVersion": "live"
+  }
+ ]
+}

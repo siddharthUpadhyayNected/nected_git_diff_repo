@@ -1,0 +1,29 @@
+{
+ "entityType": "module_schema",
+ "data": {
+  "createdAt": "2026-11-27T11:20:33.406Z",
+  "updatedAt": "2026-11-27T11:20:33.406Z",
+  "isDeleted": false,
+  "entityId": "35ecc19c-e1a1-47e5-94e1-e126b80ad8a9",
+  "name": "LifeAssuredAge",
+  "moduleId": "ba363459-fb74-4b9f-ac36-910611385970",
+  "dataType": "numeric",
+  "usageType": "optional",
+  "options": null
+ },
+ "dependencies": [
+  {
+   "isDeleted": false,
+   "createdAt": "2026-11-27T11:20:33.409205Z",
+   "updatedAt": "2026-11-27T11:20:33.409205Z",
+   "entityCommitId": "",
+   "entityType": "module_schema",
+   "entityId": "35ecc19c-e1a1-47e5-94e1-e126b80ad8a9",
+   "entityVersion": "live",
+   "entityNodeId": "module",
+   "dependencyType": "module",
+   "dependencyId": "ba363459-fb74-4b9f-ac36-910611385970",
+   "dependencyVersion": "live"
+  }
+ ]
+}
